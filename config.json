@@ -1,0 +1,11 @@
+{
+    "api_url": "http://172.16.20.18:11434/api/generate",
+    "model_name": "llava",
+    "recent_projects": [
+        "D:/\u77ff\u5c71\u6807\u6ce8\\\u77ff\u5c71\u6807\u6ce8",
+        "D:/\u77ff\u5c71\u5b89\u5168/\u77ff\u5c71\u5b89\u5168",
+        "D:/\u4eba\\\u4eba",
+        "D:/\u77ff\u5c71\u5b89\u5168\\\u77ff\u5c71\u5b89\u5168"
+    ],
+    "last_project_path": "D:/\u77ff\u5c71\u6807\u6ce8\\\u77ff\u5c71\u6807\u6ce8"
+}

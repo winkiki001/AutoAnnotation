@@ -1,0 +1,6 @@
+PyQt5
+opencv-python
+PyYAML
+ultralytics
+numpy
+# requests # 如果您计划通过requests库进行AI API调用或其他网络交互，请取消注释此行。
